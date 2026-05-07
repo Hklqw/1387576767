@@ -1,0 +1,3 @@
+USE online_mall;
+ALTER TABLE products ADD COLUMN seller_id BIGINT DEFAULT NULL;
+ALTER TABLE products ADD COLUMN seller_type VARCHAR(20) DEFAULT 'OFFICIAL';

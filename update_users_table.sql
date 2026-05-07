@@ -1,0 +1,3 @@
+USE online_mall;
+ALTER TABLE users ADD COLUMN company_name VARCHAR(100) DEFAULT NULL;
+ALTER TABLE users ADD COLUMN license_code VARCHAR(50) DEFAULT NULL;

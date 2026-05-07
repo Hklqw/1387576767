@@ -1,0 +1,40 @@
+spring:
+  application:
+    name: online-mall
+  
+  datasource:
+    url: jdbc:mysql://localhost:3306/online_mall?useUnicode=true&characterEncoding=UTF-8&useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&connectionCollation=utf8mb4_unicode_ci
+    username: root
+    password: 3798690
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+    open-in-view: false
+  
+  sql:
+    init:
+      mode: never
+      schema-locations: classpath:schema.sql
+      data-locations: classpath:data.sql
+      continue-on-error: true
+      encoding: UTF-8
+
+server:
+  port: 9090
+
+# JWT Configuration
+jwt:
+  secret: onlineMallSecretKeyForJwtTokenGenerationAndValidation2024
+  expiration: 86400000  # 24 hours in milliseconds
+
+# Logging
+logging:
+  level:
+    com.mall: DEBUG
+    org.springframework.security: DEBUG

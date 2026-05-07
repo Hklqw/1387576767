@@ -1,0 +1,1 @@
+import{G as e}from"./index-BsS4nkRP.js";function o(t){return e({url:"/chat/send",method:"post",data:t})}function r(t){return e({url:`/chat/conversation/${t}`,method:"get"})}function s(){return e({url:"/chat/conversations",method:"get"})}export{s as a,r as g,o as s};
